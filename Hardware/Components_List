@@ -1,1 +1,19 @@
+# Hardware Components – Aero-Liquid 3
 
+| S.No | Component | Purpose |
+|---|---|---|
+| 1 | ESP32 Development Board | Main controller |
+| 2 | Chlorella vulgaris | Microalgae for photosynthesis |
+| 3 | BG-11 Medium | Nutrient medium for microalgae |
+| 4 | Transparent Chamber | Container for the algae culture |
+| 5 | Graphite Electrodes | Electrodes for the MFC |
+| 6 | Microbial Fuel Cell (MFC) | Experimental bioelectricity generation |
+| 7 | Temperature Sensor | Temperature monitoring |
+| 8 | MQ-135 Sensor | General air-quality monitoring |
+| 9 | Light Sensor (LDR) | Light intensity monitoring |
+| 10 | Water Pump | Optional water circulation |
+
+## Project Notes
+- Components listed are planned for the proposed system.
+- Actual specifications and connections will be documented during implementation.
+- Sensor readings and MFC output require experimental validation.
