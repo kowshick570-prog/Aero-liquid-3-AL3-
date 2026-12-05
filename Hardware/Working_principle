@@ -1,0 +1,19 @@
+# Working Principle – Aero-Liquid 3 (AL3)
+
+## 1. Microalgae Process
+The transparent chamber contains Chlorella vulgaris in BG-11 nutrient medium. With sufficient light, the algae perform photosynthesis, utilizing CO₂ and releasing oxygen.
+
+## 2. Microbial Fuel Cell
+The MFC uses microbial activity and electrodes to generate a small amount of electrical energy. Its output will be measured to evaluate energy-generation feasibility.
+
+## 3. Sensor Monitoring
+Temperature, light intensity, and general air-quality parameters are monitored using sensors.
+
+## 4. ESP32 Controller
+The ESP32 collects sensor readings and sends the available data to a monitoring dashboard through a wireless connection.
+
+## 5. Dashboard
+The dashboard is intended to display sensor readings and system status in real time.
+
+## Project Status
+These are the proposed operating principles. Experimental implementation and validation are pending.
