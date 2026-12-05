@@ -2,10 +2,12 @@
 ## Bio-Integrated Cooling and Energy Harvesting System for Electric Vehicles
 
 ### Abstract
-Aero-Liquid 3 (AL3) is a proposed bio-integrated system designed to explore the use of microalgae in electric vehicles. The concept combines a transparent microalgae chamber containing 
-Chlorella vulgaris with a microbial fuelcell (MFC) and an ESP32-based monitoring system.The microalgae chamber is intended to investigate photosynthetic CO₂ utilization and its potential
-contribution to thermal management. The MFC is proposed to harvest small amounts of bioelectricity using biological processes. Sensors connected to the ESP32 will monitor temperature, 
-light intensity, and air-quality parameters.The project aims to explore the feasibility of combining biological processes,renewable energy concepts, and embedded monitoring for sustainable
+Aero-Liquid 3 (AL3) is a proposed bio-integrated system designed to explore the use of microalgae in electric vehicles. 
+The concept combines a transparent microalgae chamber containing Chlorella vulgaris with a microbial fuelcell (MFC) and 
+an ESP32-based monitoring system.The microalgae chamber is intended to investigate photosynthetic CO₂ utilization and its
+potential contribution to thermal management. The MFC is proposed to harvest small amounts of bioelectricity using biological
+processes. Sensors connected to the ESP32 will monitor temperature, light intensity, and air-quality parameters.The project 
+aims to explore the feasibility of combining biological processes,renewable energy concepts, and embedded monitoring for sustainable
 EV applications. Prototype development and experimental validation are pending.
 
 ### Objectives
